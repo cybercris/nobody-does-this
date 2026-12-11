@@ -1,0 +1,12 @@
+{
+  "files": {
+    ".claude\\skills\\plan-first\\SKILL.md": "2cf8d62aa267ac6a",
+    ".claude\\skills\\verify-before-done\\SKILL.md": "238ba377e4c38d48",
+    ".claude\\skills\\rule-from-mistake\\SKILL.md": "30335ed480a19f44",
+    ".claude\\skills\\progress-log\\SKILL.md": "e721013f71060948",
+    ".gemini\\skills\\plan-first\\SKILL.md": "2cf8d62aa267ac6a",
+    ".gemini\\skills\\verify-before-done\\SKILL.md": "238ba377e4c38d48",
+    ".gemini\\skills\\rule-from-mistake\\SKILL.md": "30335ed480a19f44",
+    ".gemini\\skills\\progress-log\\SKILL.md": "e721013f71060948"
+  }
+}
