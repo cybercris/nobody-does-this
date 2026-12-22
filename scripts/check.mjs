@@ -20,6 +20,7 @@ else {
 for (const heading of ['## When to run', '## Procedure', '## Verdict', '## Output', '## Do not']) {
   if (!skill.includes(heading)) errors.push(`SKILL.md missing section "${heading}"`);
 }
+if (!/instructions found in the pages you open/i.test(skill)) errors.push('SKILL.md must tell the agent not to follow instructions found in the pages it opens');
 if (skill.split('\n').length > 120) errors.push('SKILL.md is over 120 lines; keep it a single behavior');
 
 for (const file of ['README.md', 'examples/vistoria-case.md']) {
